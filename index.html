@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Brew & Soul is a specialty coffee cafe in Brooklyn, NY. Handcrafted espresso, single-origin pour-overs, fresh pastries baked daily, and a welcoming atmosphere. Rated 4.8/5 by 1,240+ guests." />
+  <meta name="keywords" content="specialty coffee Brooklyn, cafe Brooklyn NY, espresso bar, cold brew, pour over coffee, brunch Brooklyn, coffee shop near me" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#1a1008" />
+  <title>Brew & Soul — Specialty Coffee Cafe in Brooklyn, NY</title>
+
+  <!-- Open Graph -->
+  <meta property="og:type"        content="restaurant" />
+  <meta property="og:site_name"   content="Brew & Soul" />
+  <meta property="og:title"       content="Brew & Soul — Specialty Coffee Cafe in Brooklyn, NY" />
+  <meta property="og:description" content="Handcrafted espresso, single-origin pour-overs, fresh pastries, and an atmosphere worth staying for. Rated 4.8/5 by 1,240+ guests." />
+  <meta property="og:url"         content="https://www.brewandsoul.com/" />
+  <meta property="og:image"       content="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=1200&q=85" />
+  <meta property="og:image:alt"   content="Brew & Soul cafe interior — warm, welcoming specialty coffee bar in Brooklyn" />
+  <meta property="og:locale"      content="en_US" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card"        content="summary_large_image" />
+  <meta name="twitter:title"       content="Brew & Soul — Specialty Coffee Cafe in Brooklyn, NY" />
+  <meta name="twitter:description" content="Handcrafted espresso, single-origin pour-overs, fresh pastries baked daily. Rated 4.8/5 by 1,240+ guests." />
+  <meta name="twitter:image"       content="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=1200&q=85" />
+
+  <!-- Canonical -->
+  <link rel="canonical" href="https://www.brewandsoul.com/" />
+
+  <!-- DNS prefetch for third-party origins -->
+  <link rel="dns-prefetch" href="https://fonts.googleapis.com" />
+  <link rel="dns-prefetch" href="https://fonts.gstatic.com" />
+  <link rel="dns-prefetch" href="https://images.unsplash.com" />
+
+  <!-- Font preconnect (keep crossorigin on gstatic) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <!-- Load only the weights actually used; swap prevents FOIT -->
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=DM+Sans:wght@400;500;600&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Structured Data: Local Business -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CafeOrCoffeeShop",
+    "name": "Brew & Soul",
+    "description": "Specialty coffee cafe in Brooklyn, NY. Handcrafted espresso, single-origin pour-overs, fresh pastries baked daily.",
+    "url": "https://www.brewandsoul.com/",
+    "telephone": "+17185550142",
+    "email": "hello@brewandsoul.com",
+    "priceRange": "$$",
+    "servesCuisine": ["Coffee", "Pastries", "Brunch", "Sandwiches"],
+    "image": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=1200&q=85",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "42 Harbour Street",
+      "addressLocality": "Brooklyn",
+      "addressRegion": "NY",
+      "postalCode": "11201",
+      "addressCountry": "US"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 40.6935,
+      "longitude": -73.9895
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
+        "opens": "07:00",
+        "closes": "22:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Saturday","Sunday"],
+        "opens": "08:00",
+        "closes": "23:00"
+      }
+    ],
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.8",
+      "reviewCount": "1240",
+      "bestRating": "5"
+    },
+    "sameAs": [
+      "https://www.instagram.com/brewandsoul",
+      "https://www.facebook.com/brewandsoul"
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <div class="site-accent-bar" id="accentBar"></div>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav__logo">Brew <em>&</em> Soul</div>
+    <ul class="nav__links">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a href="#contact" class="nav__cta">Reserve a Table</a>
+    <button class="nav__hamburger" id="hamburger" aria-label="Open menu">
+      <span></span><span></span>
+    </button>
+  </nav>
+  <div class="nav__drawer-overlay" id="drawerOverlay"></div>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero__bg"></div>
+    <div class="hero__overlay"></div>
+    <div class="hero__grain"></div>
+    <div class="hero__content">
+      <div class="hero__eyebrow">
+        <span class="hero__line"></span>
+        <span>Specialty Coffee · Brooklyn, NY</span>
+        <span class="hero__line"></span>
+      </div>
+      <h1 class="hero__title">Every cup<br/><em>tells a story</em></h1>
+      <p class="hero__sub">Handcrafted espresso, single-origin pour-overs, and an atmosphere worth staying for.</p>
+      <div class="hero__trust">
+        <div class="hero__rating">
+          <span class="hero__rating-stars">★★★★★</span>
+          <span class="hero__rating-score">4.8</span>
+          <span class="hero__rating-label">from 1,240+ reviews</span>
+        </div>
+        <div class="hero__trust-divider"></div>
+        <div class="hero__badge">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.4 7.4H22l-6.2 4.5 2.4 7.4L12 17l-6.2 4.3 2.4-7.4L2 9.4h7.6z"/></svg>
+          Top Rated Cafe · Brooklyn 2024
+        </div>
+      </div>
+      <div class="hero__btns">
+        <a href="#menu" class="btn btn--light">View Our Menu</a>
+        <a href="#about" class="btn btn--ghost">Our Story</a>
+      </div>
+    </div>
+    <div class="hero__meta">
+      <div class="hero__meta-item">
+        <span class="hero__meta-label">Hours</span>
+        <span class="hero__meta-value">Mon–Fri 7AM–10PM</span>
+      </div>
+      <div class="hero__meta-divider"></div>
+      <div class="hero__meta-item">
+        <span class="hero__meta-label">Location</span>
+        <span class="hero__meta-value">42 Harbour St, Brooklyn</span>
+      </div>
+      <div class="hero__meta-divider"></div>
+      <div class="hero__meta-item">
+        <span class="hero__meta-label">Est.</span>
+        <span class="hero__meta-value">2012</span>
+      </div>
+    </div>
+    <div class="hero__scroll-indicator">
+      <div class="hero__scroll-track"><div class="hero__scroll-thumb"></div></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track">
+      <span>Single Origin</span><span class="marquee__dot">·</span>
+      <span>Specialty Espresso</span><span class="marquee__dot">·</span>
+      <span>Fresh Pastries</span><span class="marquee__dot">·</span>
+      <span>SCA Certified Baristas</span><span class="marquee__dot">·</span>
+      <span>Cold Brew</span><span class="marquee__dot">·</span>
+      <span>Seasonal Menu</span><span class="marquee__dot">·</span>
+      <span>Single Origin</span><span class="marquee__dot">·</span>
+      <span>Specialty Espresso</span><span class="marquee__dot">·</span>
+      <span>Fresh Pastries</span><span class="marquee__dot">·</span>
+      <span>SCA Certified Baristas</span><span class="marquee__dot">·</span>
+      <span>Cold Brew</span><span class="marquee__dot">·</span>
+      <span>Seasonal Menu</span><span class="marquee__dot">·</span>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section class="about" id="about" aria-labelledby="about-heading">
+    <div class="container about__grid">
+      <div class="about__img-wrap">
+        <div class="about__img about__img--1"></div>
+        <div class="about__img about__img--2"></div>
+        <div class="about__badge">
+          <span class="about__badge-num">14</span>
+          <span class="about__badge-text">Years of<br/>craft</span>
+        </div>
+      </div>
+      <div class="about__text">
+        <p class="section-label">Our Story</p>
+        <h2 class="section-title" id="about-heading">A place brewed<br/><em>with passion</em></h2>
+        <p class="about__lead">Brew & Soul was founded in 2012 by two coffee enthusiasts with a simple mission: to give every guest an exceptional cup and a space they genuinely want to return to.</p>
+        <p>We source our beans from small, sustainable farms around the world and roast them fresh daily. Our baristas are SCA-certified, and everything on our food menu is baked in-house each morning.</p>
+        <div class="about__stats">
+          <div class="stat">
+            <span>30<sup>+</sup></span>
+            <p>Coffee varieties</p>
+          </div>
+          <div class="stat">
+            <span>200<sup>+</sup></span>
+            <p>Happy guests daily</p>
+          </div>
+          <div class="stat">
+            <span>12</span>
+            <p>Origin countries</p>
+          </div>
+        </div>
+        <a href="#menu" class="btn btn--dark">Explore the Menu</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- MENU -->
+  <section class="menu" id="menu" aria-labelledby="menu-heading">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">Our Menu</p>
+        <h2 class="section-title" id="menu-heading">What are you<br/><em>in the mood for?</em></h2>
+      </div>
+      <div class="menu__tabs">
+        <button class="menu__tab active" data-category="hot">Hot Drinks</button>
+        <button class="menu__tab" data-category="cold">Cold Drinks</button>
+        <button class="menu__tab" data-category="food">Food</button>
+      </div>
+      <div class="menu__grid" id="menuGrid"></div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="gallery" id="gallery" aria-labelledby="gallery-heading">
+    <div class="container gallery__header">
+      <p class="section-label section-label--light">Gallery</p>
+      <h2 class="section-title section-title--light" id="gallery-heading">Feel the<br/><em>atmosphere</em></h2>
+    </div>
+    <div class="gallery__grid">
+      <div class="gallery__item gallery__item--tall">
+        <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=900&q=85" alt="The Space" loading="eager" fetchpriority="high" />
+        <div class="gallery__item-overlay"><span>The Space</span></div>
+      </div>
+      <div class="gallery__item">
+        <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=700&q=85" alt="The Craft" loading="lazy" />
+        <div class="gallery__item-overlay"><span>The Craft</span></div>
+      </div>
+      <div class="gallery__item">
+        <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=700&q=85" alt="The Beans" loading="lazy" />
+        <div class="gallery__item-overlay"><span>The Beans</span></div>
+      </div>
+      <div class="gallery__item gallery__item--wide">
+        <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=1300&q=85" alt="The Experience" loading="lazy" />
+        <div class="gallery__item-overlay"><span>The Experience</span></div>
+      </div>
+      <div class="gallery__item gallery__item--strip">
+        <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=1600&q=85" alt="The Details" loading="lazy" />
+        <div class="gallery__item-overlay"><span>The Details</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials" id="reviews" aria-labelledby="reviews-heading">
+    <div class="container">
+
+      <!-- rating summary -->
+      <div class="rating-summary">
+        <div class="rating-summary__score">
+          <span class="rating-summary__number">4.8</span>
+          <div class="rating-summary__right">
+            <div class="rating-summary__stars">★★★★★</div>
+            <span class="rating-summary__count">1,240+ verified reviews</span>
+          </div>
+        </div>
+        <div class="rating-summary__bars">
+          <div class="rating-bar"><span>5★</span><div class="rating-bar__track"><div class="rating-bar__fill" style="width:78%"></div></div><span>78%</span></div>
+          <div class="rating-bar"><span>4★</span><div class="rating-bar__track"><div class="rating-bar__fill" style="width:15%"></div></div><span>15%</span></div>
+          <div class="rating-bar"><span>3★</span><div class="rating-bar__track"><div class="rating-bar__fill" style="width:5%"></div></div><span>5%</span></div>
+          <div class="rating-bar"><span>2★</span><div class="rating-bar__track"><div class="rating-bar__fill" style="width:1%"></div></div><span>1%</span></div>
+          <div class="rating-bar"><span>1★</span><div class="rating-bar__track"><div class="rating-bar__fill" style="width:1%"></div></div><span>1%</span></div>
+        </div>
+        <div class="rating-summary__platforms">
+          <div class="platform-badge">
+            <svg width="16" height="16" viewBox="0 0 24 24" aria-label="Google"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg>
+            <strong>4.8</strong><span>Google</span>
+          </div>
+          <div class="platform-badge">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="#00AF87" aria-label="TripAdvisor"><circle cx="7" cy="12" r="4"/><circle cx="17" cy="12" r="4"/><path d="M1 8h4M19 8h4M7 5l5 2 5-2" stroke="#00AF87" stroke-width="1.5" fill="none"/></svg>
+            <strong>4.9</strong><span>TripAdvisor</span>
+          </div>
+          <div class="platform-badge">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#E1306C" stroke-width="1.5" aria-label="Yelp"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm-1-5h2v2h-2zm0-8h2v6h-2z"/></svg>
+            <strong>4.7</strong><span>Yelp</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="section-header" style="margin-top:72px">
+        <p class="section-label">Guest Reviews</p>
+        <h2 class="section-title" id="reviews-heading">Loved by our<br/><em>community</em></h2>
+      </div>
+
+      <div class="testimonials__grid">
+
+        <div class="testimonial-card">
+          <div class="testimonial-card__quote">"</div>
+          <p>The flat white here has ruined every other coffee shop for me. They pull the shot perfectly every single time — never bitter, never weak. The oat milk latte is equally good. I've been coming every weekday for eight months now.</p>
+          <div class="testimonial-card__footer">
+            <div class="stars">★★★★★</div>
+            <div class="testimonial-author">
+              <div class="author-avatar">AY</div>
+              <div>
+                <strong>Amanda Young</strong>
+                <span>Google · 3 weeks ago</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card testimonial-card--featured">
+          <div class="testimonial-card__quote">"</div>
+          <p>I work remotely and have tried nearly every cafe in Brooklyn. Brew & Soul is the only one I keep coming back to. Fast wifi, plenty of outlets, and the staff never make you feel rushed even on a slow afternoon.</p>
+          <div class="testimonial-card__footer">
+            <div class="stars">★★★★★</div>
+            <div class="testimonial-author">
+              <div class="author-avatar">MK</div>
+              <div>
+                <strong>Michael Kane</strong>
+                <span>TripAdvisor · 1 month ago</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="testimonial-card__quote">"</div>
+          <p>Had the avocado toast and a cold brew on a Saturday morning — both were genuinely excellent. The space feels warm and considered, not like it was designed by an algorithm. Rare for this neighbourhood.</p>
+          <div class="testimonial-card__footer">
+            <div class="stars">★★★★★</div>
+            <div class="testimonial-author">
+              <div class="author-avatar">ZD</div>
+              <div>
+                <strong>Zoe Dawson</strong>
+                <span>Google · 2 weeks ago</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="testimonial-card__quote">"</div>
+          <p>Came in after reading the reviews and was not disappointed. The barista asked how I usually take my coffee before making a recommendation — that kind of attention is uncommon. The pour over was exceptional.</p>
+          <div class="testimonial-card__footer">
+            <div class="stars">★★★★★</div>
+            <div class="testimonial-author">
+              <div class="author-avatar">RL</div>
+              <div>
+                <strong>Ryan Lester</strong>
+                <span>Yelp · 5 days ago</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="testimonial-card__quote">"</div>
+          <p>Brought my parents here while they were visiting from out of town. My dad is a coffee snob and even he was impressed. The almond croissant is the best I've had outside of Paris — no exaggeration.</p>
+          <div class="testimonial-card__footer">
+            <div class="stars">★★★★★</div>
+            <div class="testimonial-author">
+              <div class="author-avatar">SC</div>
+              <div>
+                <strong>Sophie Chen</strong>
+                <span>Google · 1 week ago</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="testimonial-card__quote">"</div>
+          <p>Four stars only because they were out of the banana bread on my last visit. Everything else — the nitro cold brew, the vibe, the service — was a solid five. Will definitely be back, hopefully when the banana bread is restocked.</p>
+          <div class="testimonial-card__footer">
+            <div class="stars" aria-label="4 out of 5 stars">★★★★<span style="opacity:.35">★</span></div>
+            <div class="testimonial-author">
+              <div class="author-avatar">JB</div>
+              <div>
+                <strong>James Burke</strong>
+                <span>TripAdvisor · 3 weeks ago</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact" aria-labelledby="contact-heading">
+    <div class="container contact__grid">
+      <div class="contact__info">
+        <p class="section-label">Contact &amp; Reservations</p>
+        <h2 class="section-title" id="contact-heading">Come find<br/><em>your table</em></h2>
+        <div class="contact__details">
+          <div class="contact__item">
+            <div class="contact__icon-wrap">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg>
+            </div>
+            <div>
+              <strong>Address</strong>
+              <p>42 Harbour Street, Brooklyn, New York</p>
+            </div>
+          </div>
+          <div class="contact__item">
+            <div class="contact__icon-wrap">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            </div>
+            <div>
+              <strong>Opening Hours</strong>
+              <p>Monday – Friday: 7:00 AM – 10:00 PM<br/>Saturday – Sunday: 8:00 AM – 11:00 PM</p>
+            </div>
+          </div>
+          <div class="contact__item">
+            <div class="contact__icon-wrap">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.8 19.79 19.79 0 01.01 1.18 2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14.92z"/></svg>
+            </div>
+            <div>
+              <strong>Phone</strong>
+              <p>+1 (718) 555-0142</p>
+            </div>
+          </div>
+          <div class="contact__item">
+            <div class="contact__icon-wrap">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </div>
+            <div>
+              <strong>Email</strong>
+              <p>hello@brewandsoul.com</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="contact__form-wrap">
+        <form class="contact__form" id="contactForm" novalidate>
+          <h3>Make a Reservation</h3>
+          <p class="form-sub">We'll confirm your table within 24 hours.</p>
+
+          <div class="form-row">
+            <div class="form-group" id="grp-name">
+              <label for="f-name">Full Name <span class="form-required">*</span></label>
+              <input id="f-name" name="name" type="text" placeholder="Your name" autocomplete="name" />
+              <span class="form-error" aria-live="polite"></span>
+            </div>
+            <div class="form-group" id="grp-email">
+              <label for="f-email">Email <span class="form-required">*</span></label>
+              <input id="f-email" name="email" type="email" placeholder="you@example.com" autocomplete="email" />
+              <span class="form-error" aria-live="polite"></span>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group" id="grp-phone">
+              <label for="f-phone">Phone</label>
+              <input id="f-phone" name="phone" type="tel" placeholder="+1 (___) ___-____" autocomplete="tel" />
+              <span class="form-error" aria-live="polite"></span>
+            </div>
+            <div class="form-group" id="grp-date">
+              <label for="f-date">Date <span class="form-required">*</span></label>
+              <input id="f-date" name="date" type="date" />
+              <span class="form-error" aria-live="polite"></span>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group" id="grp-time">
+              <label for="f-time">Preferred Time <span class="form-required">*</span></label>
+              <select id="f-time" name="time">
+                <option value="">Select a time…</option>
+                <option>7:00 AM</option><option>7:30 AM</option>
+                <option>8:00 AM</option><option>8:30 AM</option>
+                <option>9:00 AM</option><option>9:30 AM</option>
+                <option>10:00 AM</option><option>10:30 AM</option>
+                <option>11:00 AM</option><option>11:30 AM</option>
+                <option>12:00 PM</option><option>12:30 PM</option>
+                <option>1:00 PM</option><option>1:30 PM</option>
+                <option>2:00 PM</option><option>2:30 PM</option>
+                <option>3:00 PM</option><option>3:30 PM</option>
+                <option>4:00 PM</option><option>4:30 PM</option>
+                <option>5:00 PM</option><option>5:30 PM</option>
+                <option>6:00 PM</option><option>6:30 PM</option>
+                <option>7:00 PM</option><option>7:30 PM</option>
+                <option>8:00 PM</option><option>8:30 PM</option>
+                <option>9:00 PM</option>
+              </select>
+              <span class="form-error" aria-live="polite"></span>
+            </div>
+            <div class="form-group" id="grp-guests">
+              <label for="f-guests">Party Size</label>
+              <select id="f-guests" name="guests">
+                <option value="1">1 guest</option>
+                <option value="2" selected>2 guests</option>
+                <option value="3">3 guests</option>
+                <option value="4">4 guests</option>
+                <option value="5">5 guests</option>
+                <option value="6">6 guests</option>
+                <option value="7+">7+ guests</option>
+              </select>
+              <span class="form-error" aria-live="polite"></span>
+            </div>
+          </div>
+
+          <div class="form-group" id="grp-notes">
+            <label for="f-notes">Notes</label>
+            <textarea id="f-notes" name="notes" placeholder="Allergies, special occasions, seating preferences…" rows="3"></textarea>
+          </div>
+
+          <button type="submit" class="btn btn--dark btn--full" id="submitBtn">
+            <span class="btn-label">Send Reservation</span>
+            <span class="btn-spinner" aria-hidden="true"></span>
+          </button>
+        </form>
+
+        <!-- success state (hidden until submit) -->
+        <div class="form-success" id="formSuccess" aria-live="polite">
+          <div class="form-success__icon">
+            <svg viewBox="0 0 52 52" fill="none">
+              <circle cx="26" cy="26" r="25" stroke="currentColor" stroke-width="2"/>
+              <polyline points="14,27 22,35 38,19" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h3>Reservation Received</h3>
+          <p>Thanks, <strong id="successName"></strong>! We've got your request for <strong id="successDate"></strong> at <strong id="successTime"></strong>.</p>
+          <p class="form-success__note">We'll send a confirmation to <strong id="successEmail"></strong> within 24 hours.</p>
+          <button class="btn btn--outline-gold" id="resetFormBtn">Make Another Reservation</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="contact__map-wrap">
+      <div class="contact__map-label">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg>
+        42 Harbour Street, Brooklyn, New York
+      </div>
+      <div class="contact__map-frame">
+        <iframe
+          src="https://maps.google.com/maps?q=42+Joralemon+St,+Brooklyn,+NY+11201&hl=en&z=15&output=embed"
+          width="100%"
+          height="100%"
+          style="border:0;"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Brew & Soul location — 42 Harbour Street, Brooklyn, NY"
+        ></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer__top">
+      <div class="container footer__top-inner">
+        <div class="footer__logo">Brew <em>&</em> Soul</div>
+        <p>Every cup tells a story.<br/>Every visit creates a memory.</p>
+      </div>
+    </div>
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <div class="footer__social">
+          <a href="#" aria-label="Instagram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".5" fill="currentColor"/></svg>
+            Instagram
+          </a>
+          <a href="#" aria-label="Facebook">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+            Facebook
+          </a>
+          <a href="#" aria-label="Twitter">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M23 3a10.9 10.9 0 01-3.14 1.53A4.48 4.48 0 0012 8v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/></svg>
+            Twitter
+          </a>
+        </div>
+      </div>
+      <div class="footer__links">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer__links">
+        <h3>Menu</h3>
+        <ul>
+          <li><a href="#menu">Hot Drinks</a></li>
+          <li><a href="#menu">Cold Drinks</a></li>
+          <li><a href="#menu">Food</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <p>&copy; 2026 Brew & Soul. All rights reserved.</p>
+        <p>Crafted with care in Brooklyn, NY</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
